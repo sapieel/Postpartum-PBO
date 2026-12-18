@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Postpartum Care — Ruang Aman untuk Ibu Baru</title>
+  <meta name="description"
+    content="Pendamping harian untuk ibu baru: mood check-in, jurnal privat, relaksasi singkat, edukasi terpercaya, dan akses tenaga profesional dalam satu ruang yang hangat.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/landing.css">
+  <script src="js/guard.js"></script>
+</head>
+
+<body class="landing-active">
+  <div class="landing-page">
+
+    <!-- ===== Navbar ===== -->
+    <header class="landing-nav">
+      <div class="landing-nav-inner">
+        <a class="landing-brand" href="index.html" aria-label="PostpartumCare — Beranda">
+          <span class="landing-logo" aria-hidden="true"><i class="fa-solid fa-spa"></i></span>
+          <span class="landing-brand-text">
+            <strong>PostpartumCare</strong>
+            <small>Pendamping Ibu Pascapersalinan</small>
+          </span>
+        </a>
+
+        <nav class="landing-links" id="landing-links" aria-label="Navigasi utama">
+          <a href="#fitur">Fitur</a>
+          <a href="#cara-kerja">Cara Kerja</a>
+          <a href="#profesional">Profesional</a>
+          <a href="#cerita-ibu">Cerita Ibu</a>
+        </nav>
+
+        <div class="landing-actions">
+          <a class="landing-btn landing-btn-ghost" href="login.html">Masuk</a>
+          <a class="landing-btn landing-btn-primary" href="register.html">Mulai Gratis</a>
+          <button class="landing-menu-toggle" id="landing-menu-toggle" type="button"
+            aria-label="Buka menu navigasi" aria-controls="landing-links" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="landing-main">
+
+      <!-- ===== Hero ===== -->
+      <section class="landing-hero" aria-labelledby="hero-title">
+        <div class="landing-hero-copy">
+          <span class="landing-eyebrow">RUANG AMAN UNTUK IBU BARU</span>
+          <h1 class="landing-title" id="hero-title">Rawat diri,<br>tumbuh bersama si kecil.</h1>
+          <p class="landing-desc">
+            Pendamping harian untuk memahami suasana hati, menulis jurnal, menemukan jeda relaksasi, dan terhubung
+            dengan tenaga profesional yang tepat. Semua dalam satu ruang yang hangat dan privat.
+          </p>
+          <div class="landing-hero-actions">
+            <a class="landing-btn landing-btn-primary landing-btn-lg" href="register.html">Mulai Perjalanan</a>
+            <a class="landing-btn landing-btn-secondary landing-btn-lg" href="login.html">Masuk ke Akun</a>
+          </div>
+          <div class="landing-trust">
+            <div class="landing-avatars" aria-hidden="true">
+              <span class="avatar-a">RA</span>
+              <span class="avatar-b">NS</span>
+              <span class="avatar-c">DP</span>
+              <span class="avatar-d">+2k</span>
+            </div>
+            <p><strong>2.400+ ibu</strong> sudah menemukan ruang aman mereka di sini.</p>
+          </div>
+          <p class="landing-safe-note">Privat, aman, dan bukan pengganti konsultasi medis profesional.</p>
+        </div>
+
+        <div class="landing-hero-visual" aria-hidden="true">
+          <div class="landing-orb landing-orb-one"></div>
+          <div class="landing-orb landing-orb-two"></div>
+          <div class="landing-visual-orb"></div>
+
+          <!-- Kartu Mood Check-In -->
+          <div class="landing-mock-card landing-mock-main">
+            <div class="mock-top">
+              <div>
+                <span class="mock-eyebrow">MOOD CHECK-IN</span>
+                <h2>Bagaimana perasaanmu hari ini, Ibu?</h2>
+              </div>
+              <span class="mock-dot"></span>
+            </div>
+
+            <div class="mock-moods">
+              <span class="mock-mood">Tenang</span>
+              <span class="mock-mood active">Lelah</span>
+              <span class="mock-mood">Cemas</span>
+              <span class="mock-mood">Sedih</span>
+            </div>
+
+            <div class="mock-chart">
+              <span style="height: 50%;"></span>
+              <span style="height: 76%;"></span>
+              <span style="height: 56%;"></span>
+              <span class="active" style="height: 100%;"></span>
+              <span style="height: 70%;"></span>
+              <span style="height: 85%;"></span>
+              <span style="height: 64%;"></span>
+            </div>
+
+            <div class="mock-footer">
+              <span>Ritme emosi 7 hari</span>
+              <strong>+14% lebih stabil</strong>
+            </div>
+          </div>
+
+          <!-- Kartu Daily Journal -->
+          <div class="landing-mock-card landing-mock-float landing-mock-journal">
+            <span class="mock-float-label">DAILY JOURNAL</span>
+            <p>&ldquo;Hari ini terasa panjang, tapi aku bangga sudah memberi jeda untuk diriku.&rdquo;</p>
+            <div class="mock-tags">
+              <span>#lelah</span>
+              <span>#bersyukur</span>
+            </div>
+          </div>
+
+          <!-- Kartu Micro-Relaxation -->
+          <div class="landing-mock-card landing-mock-float landing-mock-relax">
+            <span class="mock-relax-icon">3</span>
+            <div class="mock-relax-copy">
+              <strong>Pernapasan Tenang</strong>
+              <small>03:00 menit</small>
+            </div>
+            <span class="mock-play">Mulai</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== Proof Strip ===== -->
+      <div class="landing-proof-wrap">
+        <div class="landing-proof">
+          <span>Dirancang bersama</span>
+          <strong>Psikolog klinis perinatal</strong>
+          <i aria-hidden="true"></i>
+          <strong>Bidan konselor laktasi</strong>
+          <i aria-hidden="true"></i>
+          <strong>Dokter spesialis obstetri</strong>
+        </div>
+      </div>
+
+      <!-- ===== Fitur ===== -->
+      <section class="landing-section landing-features" id="fitur" aria-labelledby="fitur-title">
+        <div class="landing-section-head">
+          <span class="landing-kicker">SATU RUANG, BANYAK BENTUK DUKUNGAN</span>
+          <h2 id="fitur-title">Pendampingan yang mengikuti ritme harimu.</h2>
+          <p>Fitur sederhana yang dirancang untuk ibu baru: tidak menambah beban, justru membantu menemukan jeda.</p>
+        </div>
+
+        <div class="landing-feature-grid">
+          <article class="landing-feature-card">
+            <span class="landing-feature-number">01</span>
+            <h3>Mood Check-In</h3>
+            <p>Kenali ritme emosi dan pemicunya lewat pencatatan singkat yang mudah diisi kapan saja.</p>
+            <a class="landing-text-link" href="mood.html">Coba mood check-in <span aria-hidden="true">&rarr;</span></a>
+          </article>
+
+          <article class="landing-feature-card">
+            <span class="landing-feature-number">02</span>
+            <h3>Daily Journal</h3>
+            <p>Ruang privat untuk menuangkan cerita, rasa syukur, dan hal-hal yang sedang membebani pikiran.</p>
+            <a class="landing-text-link" href="journal.html">Mulai menulis <span aria-hidden="true">&rarr;</span></a>
+          </article>
+
+          <article class="landing-feature-card">
+            <span class="landing-feature-number">03</span>
+            <h3>Micro-Relaxation</h3>
+            <p>Latihan pernapasan tiga menit untuk meredakan tegang bahu dan menenangkan pikiran yang penuh.</p>
+            <a class="landing-text-link" href="relaxation.html">Cari jeda sejenak <span aria-hidden="true">&rarr;</span></a>
+          </article>
+
+          <article class="landing-feature-card">
+            <span class="landing-feature-number">04</span>
+            <h3>Edukasi Terpercaya</h3>
+            <p>Artikel pemulihan fisik dan kesehatan mental yang ditinjau tenaga medis, sesuai fase nifas.</p>
+            <a class="landing-text-link" href="edukasi.html">Baca panduan <span aria-hidden="true">&rarr;</span></a>
+          </article>
+
+          <article class="landing-feature-card">
+            <span class="landing-feature-number">05</span>
+            <h3>Profesional Access</h3>
+            <p>Lihat profil, jadwal, dan ajukan sesi bersama psikolog, bidan, atau dokter terverifikasi.</p>
+            <a class="landing-text-link" href="bantuan.html">Lihat direktori <span aria-hidden="true">&rarr;</span></a>
+          </article>
+
+          <article class="landing-feature-card">
+            <span class="landing-feature-number">06</span>
+            <h3>Profil &amp; Privasi</h3>
+            <p>Atur informasi akun dan preferensi pendampingan. Catatan pribadi tetap tersimpan untukmu.</p>
+            <a class="landing-text-link" href="profile.html">Kelola profil <span aria-hidden="true">&rarr;</span></a>
+          </article>
+        </div>
+      </section>
+
+      <!-- ===== Cara Kerja ===== -->
+      <section class="landing-how" id="cara-kerja" aria-labelledby="cara-kerja-title">
+        <div class="landing-how-inner">
+          <div class="landing-section-head">
+            <span class="landing-kicker">CARA KERJA</span>
+            <h2 id="cara-kerja-title">Tiga langkah kecil untuk mulai merasa didampingi.</h2>
+            <p>Mulai dari hal sederhana. Tidak perlu sempurna untuk merawat diri.</p>
+          </div>
+
+          <div class="landing-steps">
+            <div class="landing-step">
+              <span class="step-number">01</span>
+              <div class="landing-step-card">
+                <h3>Daftar dengan tenang</h3>
+                <p>Buat akun dan tentukan fase pemulihan agar panduan yang muncul lebih relevan untukmu.</p>
+              </div>
+            </div>
+
+            <div class="landing-step">
+              <span class="step-number">02</span>
+              <div class="landing-step-card">
+                <h3>Ceritakan harimu</h3>
+                <p>Isi mood check-in atau tulis jurnal sebanyak yang kamu mau. Tidak ada penilaian di sini.</p>
+              </div>
+            </div>
+
+            <div class="landing-step">
+              <span class="step-number">03</span>
+              <div class="landing-step-card">
+                <h3>Ambil jeda yang tepat</h3>
+                <p>Pilih relaksasi, baca edukasi, atau hubungi profesional ketika kamu butuh dukungan lebih.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== Profesional ===== -->
+      <section class="landing-section landing-professional-section" id="profesional"
+        aria-labelledby="profesional-title">
+        <div class="landing-professional">
+          <div class="landing-professional-copy">
+            <span class="landing-badge">PENDUKUNG TERVERIFIKASI</span>
+            <h2 id="profesional-title">Kamu tidak harus menjalani semuanya sendirian.</h2>
+            <p>
+              Terhubung dengan psikolog klinis perinatal, bidan konselor laktasi, dan dokter spesialis obstetri yang
+              berpengalaman.
+            </p>
+            <a class="landing-btn landing-btn-primary" href="bantuan.html">Jelajahi Direktori</a>
+          </div>
+
+          <div class="landing-professional-card">
+            <div class="pro-preview-head">
+              <span class="pro-preview-avatar">RK</span>
+              <div>
+                <strong>Rina Kusuma, M.Psi.</strong>
+                <small>Psikolog Klinis Perinatal</small>
+              </div>
+            </div>
+            <span class="pro-preview-meta">8 tahun pengalaman &nbsp;|&nbsp; Video call &nbsp;|&nbsp; Chat intensif</span>
+            <div class="pro-preview-tags">
+              <span>Kecemasan nifas</span>
+              <span>Tidur &amp; lelah</span>
+            </div>
+            <div class="pro-preview-footer">
+              <span>Jadwal tersedia minggu ini</span>
+              <a class="landing-btn landing-btn-primary" href="bantuan.html">Lihat Jadwal</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== Testimoni ===== -->
+      <section class="landing-section landing-testimonials" id="cerita-ibu" aria-labelledby="cerita-title">
+        <div class="landing-section-head">
+          <span class="landing-kicker">CERITA IBU</span>
+          <h2 id="cerita-title">Ruang kecil yang membuat hari terasa lebih ringan.</h2>
+          <p>Cerita nyata dari ibu yang menemukan jeda dan dukungan di sini.</p>
+        </div>
+
+        <div class="landing-testimonial-grid">
+          <article class="landing-testimonial">
+            <span class="testi-stars">5.0</span>
+            <p>&ldquo;Mood check-in bikin aku lebih sadar pola lelahku. Ternyata yang aku butuh bukan jadi ibu sempurna,
+              tapi tidur cukup.&rdquo;</p>
+            <div class="testi-author">
+              <span class="testi-avatar">RA</span>
+              <div>
+                <strong>Rani A.</strong>
+                <small>Ibu 1 anak - Hari ke-12</small>
+              </div>
+            </div>
+          </article>
+
+          <article class="landing-testimonial">
+            <span class="testi-stars">5.0</span>
+            <p>&ldquo;Jurnalnya terasa seperti teman yang tidak menghakimi. Aku bisa menuangkan rasa cemas tanpa takut
+              dianggap lemah.&rdquo;</p>
+            <div class="testi-author">
+              <span class="testi-avatar">NS</span>
+              <div>
+                <strong>Nadia S.</strong>
+                <small>Ibu 2 anak - Hari ke-34</small>
+              </div>
+            </div>
+          </article>
+
+          <article class="landing-testimonial">
+            <span class="testi-stars">5.0</span>
+            <p>&ldquo;Sesi dengan psikolog perinatal membantu banget. Prosesnya jelas, privat, dan aku merasa
+              benar-benar didengar.&rdquo;</p>
+            <div class="testi-author">
+              <span class="testi-avatar">DP</span>
+              <div>
+                <strong>Dewi P.</strong>
+                <small>Ibu 1 anak - Hari ke-48</small>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- ===== CTA ===== -->
+      <section class="landing-cta-wrap" aria-labelledby="cta-title">
+        <div class="landing-cta">
+          <div class="landing-cta-orb landing-cta-orb-one" aria-hidden="true"></div>
+          <div class="landing-cta-orb landing-cta-orb-two" aria-hidden="true"></div>
+
+          <div class="landing-cta-copy">
+            <h2 id="cta-title">Hari ini, beri dirimu ruang untuk bernapas.</h2>
+            <p>Gratis untuk memulai. Catatanmu privat. Kamu bisa berhenti kapan saja.</p>
+          </div>
+
+          <div class="landing-cta-actions">
+            <a class="landing-btn landing-btn-white" href="register.html">Buat Akun Gratis</a>
+            <a class="landing-btn landing-btn-outline-light" href="login.html">Masuk</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ===== Footer ===== -->
+    <footer class="landing-footer">
+      <div class="landing-footer-inner">
+        <div class="landing-footer-top">
+          <div class="landing-footer-brand">
+            <a class="landing-brand" href="index.html" aria-label="PostpartumCare — Beranda">
+              <span class="landing-logo" aria-hidden="true"><i class="fa-solid fa-spa"></i></span>
+              <span class="landing-brand-text">
+                <strong>PostpartumCare</strong>
+                <small>Pendamping Ibu Pascapersalinan</small>
+              </span>
+            </a>
+            <p>
+              Pendamping emosional harian untuk ibu pascapersalinan.<br>
+              Bukan pengganti diagnosis atau perawatan medis profesional.
+            </p>
+          </div>
+
+          <div class="landing-footer-columns">
+            <nav class="landing-footer-col" aria-label="Produk">
+              <h4>Produk</h4>
+              <a href="#fitur">Fitur</a>
+              <a href="#cara-kerja">Cara Kerja</a>
+              <a href="#profesional">Profesional</a>
+            </nav>
+
+            <nav class="landing-footer-col" aria-label="Dukungan">
+              <h4>Dukungan</h4>
+              <a href="bantuan.html">Pusat Bantuan</a>
+              <a href="#" onclick="return false;" title="Segera hadir">Privasi</a>
+              <a href="#" onclick="return false;" title="Segera hadir">Ketentuan</a>
+            </nav>
+
+            <nav class="landing-footer-col" aria-label="Tentang">
+              <h4>Tentang</h4>
+              <a href="#" onclick="return false;" title="Segera hadir">Tentang Kami</a>
+              <a href="#" onclick="return false;" title="Segera hadir">Kontak</a>
+              <a href="#" onclick="return false;" title="Segera hadir">Blog</a>
+            </nav>
+          </div>
+        </div>
+
+        <div class="landing-footer-note">
+          <span>&copy; 2026 Postpartum Care. Dibuat dengan hangat untuk ibu baru.</span>
+          <span>Privat &nbsp;|&nbsp; Aman &nbsp;|&nbsp; Tidak menghakimi</span>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script src="js/landing.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Masuk — Postpartum Care</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;1,600&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/auth.css">
+</head>
+
+<body>
+
+    <div id="app-header"></div>
+
+    <main class="main-content">
+
+        <section id="tab-login" class="tab-view active">
+
+            <div class="auth-page-container">
+
+                <!-- KOLOM KIRI -->
+                <div class="auth-brand-card">
+
+                    <div class="hero-badge">
+                        <i class="fa-solid fa-spa"></i>
+                        Ruang Pendamping Pribadi
+                    </div>
+
+                    <h1 class="auth-hero-title">
+                        Selamat Datang Kembali,<br>
+                        Ibu Hebat.
+                    </h1>
+
+                    <p class="auth-hero-desc">
+                        Masa pascapersalinan adalah perjalanan berharga.
+                        Masuk ke akunmu untuk melanjutkan pencatatan
+                        suasana hati, menulis curahan jurnal, dan
+                        mengakses panduan pemulihan harian.
+                    </p>
+
+                    <div class="auth-quote-card">
+                        <p class="auth-quote-text">
+                            “Ibu tidak perlu menjadi sempurna untuk
+                            menjadi ibu yang luar biasa bagi si kecil.
+                            Rawatlah dirimu sebagaimana engkau merawat
+                            buah hatimu.”
+                        </p>
+
+                        <span class="auth-quote-author">
+                            — Komunitas Postpartum Care
+                        </span>
+                    </div>
+
+                    <div class="auth-trust-list">
+
+                        <div class="trust-item">
+                            <span class="trust-icon">
+                                <i class="fa-solid fa-lock"></i>
+                            </span>
+                            <span>
+                                Data jurnal refleksi dan mood
+                                <strong>100% tersimpan privat</strong>
+                            </span>
+                        </div>
+
+                        <div class="trust-item">
+                            <span class="trust-icon">
+                                <i class="fa-solid fa-user-doctor"></i>
+                            </span>
+                            <span>
+                                Seluruh informasi edukasi
+                                <strong>ditinjau oleh tenaga medis</strong>
+                            </span>
+                        </div>
+
+                        <div class="trust-item">
+                            <span class="trust-icon">
+                                <i class="fa-solid fa-shield-halved"></i>
+                            </span>
+                            <span>
+                                Kepatuhan penuh pada UU Pelindungan
+                                Data Pribadi
+                            </span>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- KOLOM KANAN -->
+                <div class="auth-form-card">
+
+                    <div class="auth-form-header">
+                        <h2 class="auth-title">
+                            Masuk ke Akun Anda
+                        </h2>
+
+                        <p class="auth-subtitle">
+                            Pilih peran akun dan masukkan
+                            kredensial terdaftar.
+                        </p>
+                    </div>
+
+                    <!-- PILIH ROLE -->
+                    <div class="role-selector-tabs">
+
+                        <button type="button"
+                                class="role-tab active"
+                                data-role="ibu"
+                                onclick="selectLoginRole('ibu')">
+                            <i class="fa-solid fa-baby"></i>
+                            Ibu Pascasalin
+                        </button>
+
+                        <button type="button"
+                                class="role-tab"
+                                data-role="pro"
+                                onclick="selectLoginRole('pro')">
+                            <i class="fa-solid fa-user-doctor"></i>
+                            Tenaga Medis
+                        </button>
+
+                        <button type="button"
+                                class="role-tab"
+                                data-role="admin"
+                                onclick="selectLoginRole('admin')">
+                            <i class="fa-solid fa-gear"></i>
+                            Admin
+                        </button>
+
+                    </div>
+
+                    <!-- PESAN ERROR -->
+                    <div id="login-error"
+                         class="form-group"
+                         style="display:none; color:#c0392b;">
+                        Email atau kata sandi salah.
+                        Silakan coba kembali.
+                    </div>
+
+                    <!-- FORM LOGIN KE SERVLET -->
+                    <form action="login" method="post">
+
+                        <div class="form-group">
+
+                            <label class="form-label"
+                                   for="login-email">
+                                Alamat Email
+                            </label>
+
+                            <input
+                                type="email"
+                                id="login-email"
+                                name="email"
+                                class="form-input"
+                                placeholder="nama@email.com"
+                                value="ibu.rani@postpartum.id"
+                                required>
+
+                        </div>
+
+                        <div class="form-group">
+
+                            <div class="label-with-link">
+
+                                <label class="form-label"
+                                       for="login-password"
+                                       style="margin-bottom:0;">
+                                    Kata Sandi
+                                </label>
+
+                                <a href="javascript:void(0)"
+                                   class="form-link-subtle">
+                                    Lupa kata sandi?
+                                </a>
+
+                            </div>
+
+                            <input
+                                type="password"
+                                id="login-password"
+                                name="password"
+                                class="form-input"
+                                placeholder="Masukkan kata sandi..."
+                                required>
+
+                        </div>
+
+                        <div class="form-group checkbox-group">
+
+                            <label class="checkbox-label">
+                                <input
+                                    type="checkbox"
+                                    id="login-remember"
+                                    name="ingatSaya">
+
+                                <span>
+                                    Ingat saya di perangkat desktop ini
+                                </span>
+                            </label>
+
+                        </div>
+
+                        <button type="submit"
+                                class="btn btn-primary btn-block auth-submit-btn">
+
+                            Masuk ke Akun Sekarang
+
+                            <i class="fa-solid fa-arrow-right"></i>
+
+                        </button>
+
+                    </form>
+
+                    <div class="auth-switch-text">
+
+                        Belum memiliki akun Postpartum Care?
+
+                        <a class="btn-text-highlight"
+                           href="register.html">
+                            Daftar Akun Baru
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- JAVASCRIPT UNTUK TAMPILAN DAN PEMILIHAN ROLE -->
+    <script src="js/data.js"></script>
+    <script src="js/icons.js"></script>
+    <script src="js/common.js"></script>
+    <script src="js/api.js"></script>
+    <script src="js/auth.js"></script>
+
+    <!-- MENAMPILKAN PESAN JIKA LOGIN GAGAL -->
+    <script>
+        const params = new URLSearchParams(window.location.search);
+
+        const loginError = document.getElementById("login-error");
+        const pesanError = {
+            "1": null, // pesan bawaan: email atau password salah
+            "2": "Server tidak dapat terhubung ke database. Pastikan MySQL XAMPP aktif."
+        };
+
+        if (params.has("error")) {
+            if (pesanError[params.get("error")]) loginError.textContent = pesanError[params.get("error")];
+            loginError.style.display = "block";
+        } else if (params.get("expired") === "1") {
+            loginError.textContent = "Sesi Anda sudah berakhir. Silakan login kembali.";
+            loginError.style.display = "block";
+        }
+    </script>
+
+</body>
+</html>
